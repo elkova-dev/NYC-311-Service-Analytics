@@ -1,0 +1,9 @@
+requests<3,>=2.31
+
+[dashboard]
+streamlit<2,>=1.32
+pandas<3,>=2.1
+plotly<7,>=5.20
+
+[dev]
+pytest<10,>=8

@@ -1,0 +1,159 @@
+﻿problem,total_requests,closed_requests,valid_closed_requests,avg_closure_hours
+Illegal Parking,12187,12187,12187,2.53
+Noise - Residential,10874,10868,10868,1.64
+Noise - Street/Sidewalk,4571,4571,4571,1.62
+Blocked Driveway,3600,3600,3600,2.96
+UNSANITARY CONDITION,2669,2658,2658,393.16
+Dirty Condition,1422,1405,1405,37.52
+Noise - Commercial,1413,1413,1413,1.57
+Noise,1315,1315,1315,115.02
+HEAT/HOT WATER,1289,1289,1289,23.8
+Abandoned Vehicle,1277,1277,1277,4.39
+PLUMBING,1256,1256,1256,354.38
+Encampment,1202,1202,1202,82.7
+PAINT/PLASTER,1143,1141,1141,316.17
+Street Condition,1138,1065,1065,75.75
+Homeless Person Assistance,1061,1061,1061,19.68
+Noise - Vehicle,1050,1050,1050,1.58
+Water System,888,864,864,80.78
+Derelict Vehicles,877,876,875,31.35
+Illegal Dumping,830,820,820,79.46
+Missed Collection,826,826,826,62.54
+DOOR/WINDOW,807,805,805,383.62
+Building/Use,790,756,756,3653.01
+Street Light Condition,732,694,694,679.07
+General Construction/Plumbing,716,688,688,1016.97
+Vendor Enforcement,703,703,703,0.33
+Traffic Signal Condition,690,685,685,18.59
+WATER LEAK,660,658,658,374.78
+GENERAL,628,626,626,514.11
+Sidewalk Condition,590,589,589,246.79
+Maintenance or Facility,576,560,560,1431.13
+Non-Emergency Police Matter,574,574,574,1.79
+Noise - Helicopter,554,271,271,8942.54
+FLOORING/STAIRS,540,540,540,444.08
+ELECTRIC,538,537,537,415.02
+Obstruction,499,490,490,48.51
+Rodent,498,498,498,39.01
+For Hire Vehicle Complaint,479,307,307,3178.47
+Damaged Tree,464,414,414,757.7
+Graffiti,461,458,458,332.9
+APPLIANCE,444,444,444,507.63
+Drug Activity,441,441,441,1.11
+Overgrown Tree/Branches,441,301,301,941.13
+Elevator,409,409,409,932.32
+Lead,394,392,392,50.97
+Consumer Complaint,372,371,371,475.07
+Sewer,323,298,298,50.53
+Residential Disposal Complaint,308,308,308,48.58
+Panhandling,295,295,295,1.48
+Noise - Park,291,291,291,1.52
+Dead Animal,275,275,275,58.0
+SAFETY,274,273,273,327.61
+Food Establishment,244,244,244,1348.27
+Root/Sewer/Sidewalk Condition,227,160,160,3239.59
+Traffic,227,227,227,1.49
+Curb Condition,216,216,216,610.21
+Taxi Complaint,210,17,17,3794.6
+Dead/Dying Tree,200,164,164,1331.82
+Air Quality,195,195,195,79.59
+Animal-Abuse,177,177,177,2.7
+Indoor Air Quality,161,160,160,20.3
+Violation of Park Rules,157,157,157,46.98
+Illegal Tree Damage,151,136,136,785.18
+Drinking,134,134,134,2.01
+Street Sweeping Complaint,128,128,128,99.26
+Noise - House of Worship,127,127,127,0.78
+Real Time Enforcement,127,127,127,24.98
+Smoking or Vaping,126,126,126,1167.94
+Illegal Posting,108,108,108,84.31
+Lost Property,108,108,108,69.25
+Mobile Food Vendor,103,103,103,1439.25
+Outdoor Dining,103,103,103,58.19
+Litter Basket Request,102,102,102,85.61
+Cannabis Retailer,100,100,100,992.21
+Animal in a Park,95,95,95,208.06
+Water Conservation,90,90,90,52.34
+Street Sign - Damaged,86,86,86,744.16
+Boilers,83,83,83,370.82
+Special Projects Inspection Team (SPIT),81,73,73,2122.77
+Sanitation Worker or Vehicle Complaint,67,67,67,124.3
+Emergency Response Team (ERT),63,63,63,301.05
+Plumbing,57,56,56,1426.53
+Unsanitary Animal Pvt Property,57,57,57,56.78
+Abandoned Bike,55,55,55,99.69
+Highway Condition,54,54,54,463.11
+Bike/Roller/Skate Chronic,51,51,51,2.56
+Construction Lead Dust,49,0,0,
+Hazardous Materials,49,49,49,106.2
+Food Poisoning,47,41,41,1191.19
+Street Sign - Dangling,47,47,47,133.97
+Street Sign - Missing,46,46,46,393.33
+Dumpster Complaint,43,43,43,63.96
+Broken Parking Meter,42,42,42,15.87
+Unsanitary Pigeon Condition,41,41,41,31.85
+Illegal Fireworks,39,39,39,0.94
+Urinating in Public,38,38,38,1.99
+Asbestos,35,33,33,17.69
+Unleashed Dog,35,24,24,4.23
+Electrical,32,32,32,57.26
+ELEVATOR,31,31,31,323.62
+Litter Basket Complaint,30,30,30,61.53
+Day Care,29,29,29,24.24
+Bus Stop Shelter Complaint,27,27,27,392.25
+Lot Condition,27,6,6,1330.66
+Commercial Disposal Complaint,26,26,26,22.87
+New Tree Request,25,25,25,45.9
+Harboring Bees/Wasps,23,4,4,9.59
+Industrial Waste,23,23,23,37.53
+School Maintenance,21,21,21,1976.48
+Water Quality,19,19,19,386.58
+Standing Water,17,16,16,5.66
+Illegal Animal Kept as Pet,16,7,7,0.0
+OUTSIDE BUILDING,15,15,15,426.64
+Bike Rack,14,14,14,195.36
+Taxi Report,14,0,0,
+E-Scooter,13,13,13,35.07
+Investigations and Discipline (IAD),11,11,11,448.28
+Wood Pile Remaining,11,10,10,894.3
+BEST/Site Safety,9,9,9,80.25
+Disorderly Youth,9,9,9,3.8
+Mold,9,8,8,18.55
+Pet Sale,9,6,6,0.0
+Indoor Sewage,8,8,8,449.89
+Ferry Complaint,7,7,7,166.44
+Green Taxi Complaint,7,6,6,3916.34
+Mosquitoes,7,7,7,0.28
+Poison Ivy,7,7,7,1439.16
+Bench,6,6,6,506.27
+Beach/Pool/Sauna Complaint,5,5,5,227.49
+Bus Stop Shelter Placement,5,5,5,13.5
+Ferry Inquiry,5,5,5,72.3
+Plant,5,5,5,1.58
+Recycling Basket Complaint,5,5,5,23.06
+Drinking Water,4,2,2,151.99
+For Hire Vehicle Report,4,2,2,5695.96
+Illegal Animal Sold,4,2,2,0.0
+LinkNYC,4,4,4,168.25
+Posting Advertisement,4,4,4,5.98
+Cranes and Derricks,3,3,3,6.8
+Institution Disposal Complaint,3,3,3,23.58
+Scaffold Safety,3,3,3,893.22
+Sewer Maintenance,3,3,3,2633.25
+Tobacco or Non-Tobacco Sale,3,0,0,
+Animal Facility - No Permit,2,2,2,423.13
+Tattooing,2,2,2,1439.34
+Unsanitary Animal Facility,2,1,1,0.0
+Uprooted Stump,2,2,2,434.19
+Water Maintenance,2,2,2,8671.3
+Borough Office,1,1,1,7521.19
+Building Drinking Water Tank,1,1,1,19.65
+Found Property,1,0,0,
+Green Taxi Report,1,0,0,
+Lifeguard,1,1,1,380.32
+Non-Residential Heat,1,1,1,1439.28
+Public Toilet,1,1,1,2.08
+Taxi Compliment,1,1,1,3657.8
+Transfer Station Complaint,1,1,1,28.25
+Unspecified,1,1,1,78.3
+Window Guard,1,1,1,24.09

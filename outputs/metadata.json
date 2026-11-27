@@ -1,0 +1,54 @@
+{
+  "source": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "dataset_id": "erm2-nwe9",
+  "exported_utc": "2026-11-13T17:17:18+00:00",
+  "total_rows_in_database": 72018,
+  "import_runs": [
+    {
+      "run_id": 1,
+      "start_date": "2025-10-01",
+      "end_date_exclusive": "2025-10-08",
+      "status": "complete",
+      "source_count": 72018,
+      "rows_received": 72018,
+      "finished_utc": "2026-11-10T16:42:08+00:00"
+    },
+    {
+      "run_id": 2,
+      "start_date": "2025-10-01",
+      "end_date_exclusive": "2025-10-08",
+      "status": "complete",
+      "source_count": 72018,
+      "rows_received": 72018,
+      "finished_utc": "2026-11-10T16:44:28+00:00"
+    },
+    {
+      "run_id": 3,
+      "start_date": "2025-10-01",
+      "end_date_exclusive": "2025-10-08",
+      "status": "complete",
+      "source_count": 72018,
+      "rows_received": 72018,
+      "finished_utc": "2026-11-12T02:21:39+00:00"
+    },
+    {
+      "run_id": 4,
+      "start_date": "2025-10-01",
+      "end_date_exclusive": "2025-10-08",
+      "status": "complete",
+      "source_count": 72018,
+      "rows_received": 72018,
+      "finished_utc": "2026-11-13T17:17:17+00:00"
+    }
+  ],
+  "report_rows": {
+    "kpis": 1,
+    "daily_volume": 7,
+    "borough_summary": 6,
+    "problem_summary": 158,
+    "agency_summary": 15,
+    "data_quality": 1,
+    "requests_for_powerbi": 72018
+  },
+  "interpretation": "Completed requests with valid non-negative close times only for duration metrics. Closed does not prove physical resolution; results are not official SLA compliance."
+}

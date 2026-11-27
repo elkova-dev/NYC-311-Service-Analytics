@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc311-service-analytics"
+version = "0.1.0"
+description = "Reproducible NYC 311 analytics pipeline using Python, SQL, and Power BI exports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["requests>=2.31,<3"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.32,<2", "pandas>=2.1,<3", "plotly>=5.20,<7"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+nyc311 = "nyc311.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
